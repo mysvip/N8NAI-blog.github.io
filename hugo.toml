@@ -1,0 +1,42 @@
+baseURL = 'https://N8NAI-blog.github.io/'
+languageCode = 'zh-cn'
+title = 'N8NAI的个人博客'
+
+theme = 'hugo-theme-stack'
+
+# 配置搜索功能
+[outputs]
+home = ['HTML', 'RSS', 'JSON']
+
+# 主题配置
+[params]
+    # 网站描述
+    description = '欢迎来到N8NAI的个人博客'
+    # 作者信息
+    [params.author]
+        name = 'N8NAI'
+        email = 'n8nai@example.com'
+    
+    # 搜索配置
+    [params.search]
+        enable = true
+        type = 'lunr'
+    
+    # 菜单配置
+    [[params.menu.main]]
+    identifier = 'home'
+    name = '首页'
+    url = '/'    
+    weight = 1
+    
+    [[params.menu.main]]
+    identifier = 'archives'
+    name = '归档'
+    url = '/archives/'    
+    weight = 2
+    
+    [[params.menu.main]]
+    identifier = 'tags'
+    name = '标签'
+    url = '/tags/'    
+    weight = 3
